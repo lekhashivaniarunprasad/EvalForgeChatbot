@@ -139,6 +139,13 @@ async def parse_chat_request(request: Request) -> tuple[ChatRequest, list[str]]:
     )
     return chat_request, pdf_texts
 
+@app.get("/")
+def root():
+    return {
+        "status": "ok",
+        "message": "Chatbot backend is running",
+        "app_name": settings.APP_NAME,
+    }
 
 @app.get("/health")
 def health() -> dict[str, str]:
