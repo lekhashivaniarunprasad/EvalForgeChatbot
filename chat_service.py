@@ -243,6 +243,7 @@ def build_client() -> OpenAI:
     return OpenAI(
         api_key=settings.PWC_GENAI_API_KEY,
         base_url=settings.normalized_pwc_base_url,
+        default_headers={"api-key": settings.PWC_GENAI_API_KEY}  # Some Azure setups require this
     )
 
 

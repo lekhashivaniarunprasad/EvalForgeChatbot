@@ -31,7 +31,7 @@ class Settings(BaseSettings):
         "PWC_GENAI_BASE_URL",
         "https://genai-sharedservice-americas.pwc.com",
     )
-    PWC_GENAI_MODEL: str = os.getenv("PWC_GENAI_MODEL", "vertex_ai.gemini-2.0-flash")
+    PWC_GENAI_MODEL: str = os.getenv("PWC_GENAI_MODEL", "azure.gpt-4o")
     EVALUATION_TIMEOUT_SECONDS: int = getenv_int("EVALUATION_TIMEOUT_SECONDS", 60)
     CORS_ALLOW_ORIGINS: str = os.getenv(
         "CORS_ALLOW_ORIGINS",
